@@ -8,7 +8,7 @@ Hier protokoliere ich, was zum Erstellen meiner Voll-3D-Homepage für Arbeitssch
   * Laden von aktuellen Wetterdaten (u.A. auch Sonnenauf- und -untergang) von [OpenWeather](https://openweathermap.org/)
   * Einstellen der Beleuchtung
 
-# 12.05.2020 - Tag 2
+# 11.05.2020 - Tag 2
 * Analyse Unity's Assembly-Verhalten und Ausrichtung der Implementierungsstrategie.
 * Beleuchtung nach Echtzeit
   * Backend zur Ermittlung der Geo-Location des Nutzers ([ipstack](https://ipstack.com/))    
