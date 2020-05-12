@@ -12,7 +12,8 @@ Hier protokoliere ich, was zum Erstellen meiner Voll-3D-Homepage für Arbeitssch
 * Analyse Unity's Assembly-Verhalten und Ausrichtung der Implementierungsstrategie.
 * Beleuchtung nach Echtzeit
   * Backend zur Ermittlung der Geo-Location des Nutzers ([ipstack](https://ipstack.com/))    
-    https://api.itbock.de/weather-data (Caching via S3 Bucket)
+    https://api.itbock.de/weather-data (Caching via S3 Bucket)    
+    ![](images/lambda.jpg)
 
 # 10.05.2020 - Tag 1
 * Testen der Unity Technologie
