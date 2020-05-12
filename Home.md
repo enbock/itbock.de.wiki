@@ -2,6 +2,8 @@ Willkommen itbock.de Blog!
 
 Hier protokoliere ich, was zum Erstellen meiner Voll-3D-Homepage für Arbeitsschritte notwendig, welche Features erstellt und wie das Ganze gehostet wurde.
 
+![Homepage preview](images/itbock.de.jpg)
+
 # 12.05.2020 - Tag 3
 * Beleuchtung nach Echtzeit
   * Laden von aktuellen Wetterdaten (u.A. auch Sonnenauf- und -untergang) von [OpenWeather](https://openweathermap.org/)    
