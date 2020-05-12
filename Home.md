@@ -4,7 +4,8 @@ Hier protokoliere ich, was zum Erstellen meiner Voll-3D-Homepage für Arbeitssch
 
 # 12.05.2020 - Tag 3
 * Beleuchtung nach Echtzeit
-  * Laden von aktuellen Wetterdaten (u.A. auch Sonnenauf- und -untergang) von [OpenWeather](https://openweathermap.org/)
+  * Laden von aktuellen Wetterdaten (u.A. auch Sonnenauf- und -untergang) von [OpenWeather](https://openweathermap.org/)    
+  ![Loaded data in Unity](images/WeatherInspector.png)
   * Einstellen der Beleuchtung
 
 # 11.05.2020 - Tag 2
@@ -13,7 +14,7 @@ Hier protokoliere ich, was zum Erstellen meiner Voll-3D-Homepage für Arbeitssch
 * Beleuchtung nach Echtzeit
   * Backend zur Ermittlung der Geo-Location des Nutzers ([ipstack](https://ipstack.com/))    
     https://api.itbock.de/weather-data (Caching via S3 Bucket)    
-    ![](images/lambda.jpg)
+    ![Lambda CloudWatch](images/lambda.jpg)
 
 # 10.05.2020 - Tag 1
 * Testen der Unity Technologie
