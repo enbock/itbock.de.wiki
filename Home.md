@@ -7,8 +7,10 @@ Hier protokoliere ich, was zum Erstellen meiner Voll-3D-Homepage für Arbeitssch
 # 12.05.2020 - Tag 3
 * Beleuchtung nach Echtzeit
   * Laden von aktuellen Wetterdaten (u.A. auch Sonnenauf- und -untergang) von [OpenWeather](https://openweathermap.org/)    
-  ![Loaded data in Unity](images/WeatherInspector.png)
+  ![Daten in Unity](images/WeatherInspector.png)
   * Einstellen der Beleuchtung
+  * Berechnung der Sonnenintensität und -farbe (inklusive Atmosphärentemperatureinwirkung)
+  ![Sonnenverlauf](images/SunChange.jpg)
 
 # 11.05.2020 - Tag 2
 * Erweiterung des Loaders mit Datei-Index
