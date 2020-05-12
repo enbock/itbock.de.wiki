@@ -3,7 +3,7 @@ Willkommen itbock.de Blog!
 Hier protokolliere ich, was zum Erstellen meiner Voll-3D-Homepage für Arbeitsschritte notwendig waren, 
 welche Features erstellt und wie das Ganze gehostet wurde.
 
-![Homepage preview](images/itbock.de.jpg)
+[![Homepage preview](images/itbock.de.jpg)](https://www.itbock.de)
 
 # 12.05.2020 - Tag 3
 * Beleuchtung nach Echtzeit
