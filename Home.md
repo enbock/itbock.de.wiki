@@ -3,7 +3,7 @@ Willkommen itbock.de Blog!
 Hier protokolliere ich, was zum Erstellen meiner Voll-3D-Homepage für Arbeitsschritte notwendig waren, 
 welche Features erstellt und wie das Ganze gehostet wurde.
 
-[![Homepage preview](images/itbock.de.jpg)](https://www.itbock.de)
+[![Homepage preview](images/itbock.de_1.jpg)](https://www.itbock.de)
 
 # 13.05.2020 - Tag 4
 Ich bin kein 3D Artist! Also brauche kaufe ich mir 3D-Models aus dem Unity Store.    
