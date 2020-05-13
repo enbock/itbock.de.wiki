@@ -8,8 +8,10 @@ welche Features erstellt und wie das Ganze gehostet wurde.
 # 13.05.2020 - Tag 4
 Ich bin kein 3D Artist! Also brauche kaufe ich mir 3D-Models aus dem Unity Store.    
 * Suche nach den passenden 3D asset
-* Neue Idee durch Asset: Terrain wird verschoben. Wir starten in der Luft!
+* Neue Idee durch Asset: Terrain wird verschoben. Wir starten in der Luft!    
   ![](images/Update12052020.jpg)
+* Info Panel hinzugefügt (dabei Ausrichtungsprinzip entwickelt)    
+  ![](images/InfoPanel.jpg)
 
 # 12.05.2020 - Tag 3
 * Beleuchtung nach Echtzeit
