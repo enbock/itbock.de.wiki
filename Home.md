@@ -5,6 +5,12 @@ welche Features erstellt und wie das Ganze gehostet wurde.
 
 [![Homepage preview](images/itbock.de.jpg)](https://www.itbock.de)
 
+# 13.05.2020 - Tag 4
+Ich bin kein 3D Artist! Also brauche kaufe ich mir 3D-Models aus dem Unity Store.    
+* Suche nach den passenden 3D asset
+* Neue Idee durch Asset: Terrain wird verschoben. Wir starten in der Luft!
+  ![](images/Update12052020.jpg)
+
 # 12.05.2020 - Tag 3
 * Beleuchtung nach Echtzeit
   * Laden von aktuellen Wetterdaten (u.A. auch Sonnenauf- und -untergang) von [OpenWeather](https://openweathermap.org/)    
