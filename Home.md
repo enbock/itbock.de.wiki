@@ -5,6 +5,11 @@ welche Features erstellt und wie das Ganze gehostet wurde.
 
 [![Homepage preview](images/itbock.de_1.jpg)](https://www.itbock.de)
 
+# 14.05.2020 - Tag 5
+* Erste UI Interaktion im Spielbereich (kein 2D Overlay im Vordergrund!)
+  * Gott hat uns eine Konsole hinlassen. Damit können wir zb. die Erde drehen.
+    ![](images/GodConsole.jpeg)
+
 # 13.05.2020 - Tag 4
 Ich bin kein 3D Artist! Also brauche kaufe ich mir 3D-Models aus dem Unity Store.    
 * Suche nach den passenden 3D asset
