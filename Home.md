@@ -9,8 +9,8 @@ welche Features erstellt und wie das Ganze gehostet wurde.
 * POC ist erledigt. Nun gehts an die Plannung.    
   ![Cloud Structure](images/itbock-cloud-006.svg)    
   ![Grid System](images/GridSystem-003.svg)
-* Implementation of admin login.
-* Implementation of ingame admin login    
+* Implementation of admin authorization backend.
+* Implementation of in-game admin login.    
   ![Admin Terminal](images/AdminTerminal.jpg)
   
 # 14.05.2020 - Tag 5
