@@ -7,8 +7,9 @@ welche Features erstellt und wie das Ganze gehostet wurde.
 
 # 15.05.2020 - Tag 6
 * POC ist erledigt. Nun gehts an die Plannung.    
-  ![Cloud Structure](images/itbock-cloud-003.svg)    
+  ![Cloud Structure](images/itbock-cloud-004.svg)    
   ![Grid System](images/GridSystem-002.svg)
+* Implementation of admin login.
   
 # 14.05.2020 - Tag 5
 * Erste UI Interaktion im Spielbereich (kein 2D Overlay im Vordergrund!)
