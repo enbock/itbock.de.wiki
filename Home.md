@@ -6,8 +6,8 @@ welche Features erstellt und wie das Ganze gehostet wurde.
 [![Homepage preview](images/itbock.de_1.jpg)](https://www.itbock.de)
 
 # 15.05.2020 - Tag 6
-* POC ist erledigt. Nun gehts an die Plannung.
-  ![](images/itbock-cloud-001.svg)
+* POC ist erledigt. Nun gehts an die Plannung.    
+  ![](images/itbock-cloud-002.svg)
   
 # 14.05.2020 - Tag 5
 * Erste UI Interaktion im Spielbereich (kein 2D Overlay im Vordergrund!)
