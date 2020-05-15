@@ -10,6 +10,8 @@ welche Features erstellt und wie das Ganze gehostet wurde.
   ![Cloud Structure](images/itbock-cloud-006.svg)    
   ![Grid System](images/GridSystem-003.svg)
 * Implementation of admin login.
+* Implementation of ingame admin login    
+  ![Admin Terminal](images/AdminTerminal.jpg)
   
 # 14.05.2020 - Tag 5
 * Erste UI Interaktion im Spielbereich (kein 2D Overlay im Vordergrund!)
