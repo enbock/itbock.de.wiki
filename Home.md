@@ -9,7 +9,13 @@ welche Features erstellt und wie das Ganze gehostet wurde.
 * Optimierung der Testumgebung (60% Zeitersparnis pro manuellen Test)
 * Justage des Skybox-Shader um Wolkenfarbe und -dichte mehr an der Realität zu erhalten.
 * Start des Grid-Manager (Konsole wir erst nach Admin-Login sichtbar)
-  ![](images/start-grid-manager.jpg) 
+  ![](images/start-grid-manager.jpg)
+* Reduzierung der Daten anhand von Neuanordnung der Elemente, so das Texturduplikate minimiert
+  werden. Die Texturkomprimierung wurde auf "Crunch" gestellt und die Texturauflösung auf 
+  4096x4096 reduziert.
+* Laden von Libraries(Asset Kollektionen in einer Datei) hinzugefügt.
+* Das "Schlürfen" der Sonne entfernt. (Sonne regiert nun sofort auf das Zeitkontinuum;)
+* Neu Idee: Eine "Testkammer" bauen, in dem Besucher den Grid-Manager ausprobieren können.
 
 # 15.05.2020 - Tag 6
 * POC ist erledigt. Nun gehts an die Plannung.    
@@ -30,7 +36,7 @@ Ich bin kein 3D Artist! Also kaufe ich mir 3D-Models aus dem Unity Store.
 * Suche nach den passenden 3D asset
 * Neue Idee durch Asset: Terrain wird verschoben. Wir starten in der Luft!    
   ![](images/Update12052020.jpg)
-* Info Panel hinzugefügt (dabei Ausrichtungsprinzip entwickelt)    
+* Informationstafel hinzugefügt    
   ![](images/InfoPanel.jpg)
 
 # 12.05.2020 - Tag 3
