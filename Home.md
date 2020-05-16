@@ -5,13 +5,20 @@ welche Features erstellt und wie das Ganze gehostet wurde.
 
 [![Homepage preview](images/itbock.de_1.jpg)](https://www.itbock.de)
 
+# 16.05.2020 - Tag 7
+* Optimierung der Testumgebung (60% Zeitersparnis pro manuellen Test)
+* Justage des Skybox-Shader um Wolkenfarbe und -dichte mehr an der Realität zu erhalten.
+* Start des Grid-Manager (Konsole wir erst nach Admin-Login sichtbar)
+  ![](images/start-grid-manager.jpg) 
+
 # 15.05.2020 - Tag 6
 * POC ist erledigt. Nun gehts an die Plannung.    
   ![Cloud Structure](images/itbock-cloud-006.svg)    
   ![Grid System](images/GridSystem-003.svg)
-* Implementation of admin authorization backend.
-* Implementation of in-game admin login.    
+* Implementation des Admin-Authorization-Backends.
+* Implementation des in-game Admin-Logins.    
   ![Admin Terminal](images/AdminTerminal.jpg)
+* Wolken hinzugefügt.
   
 # 14.05.2020 - Tag 5
 * Erste UI Interaktion im Spielbereich (kein 2D Overlay im Vordergrund!)
