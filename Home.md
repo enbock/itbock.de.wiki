@@ -5,6 +5,15 @@ welche Features erstellt und wie das Ganze gehostet wurde.
 
 [![Homepage preview](images/itbock.de_1.jpg)](https://www.itbock.de)
 
+# 17.05.2020 - Tag 8
+* Grid Manager Funktionen
+  * Anzeige der Elementbibliothek
+  * Vorschau des ausgewählten Elements
+  * Hinzufügen zum Grid
+  * Auswahl eines Grid-Elements
+  * Verschieben und Rotieren des ausgewählten Grid-Elements    
+    ![](images/grid-manager-001.jpg)
+
 # 16.05.2020 - Tag 7
 * Optimierung der Testumgebung (60% Zeitersparnis pro manuellen Test)
 * Justage des Skybox-Shader um Wolkenfarbe und -dichte mehr an der Realität zu erhalten.
