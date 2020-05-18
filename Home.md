@@ -5,6 +5,17 @@ welche Features erstellt und wie das Ganze gehostet wurde.
 
 [![Homepage preview](images/itbock.de_1.jpg)](https://www.itbock.de)
 
+# 18.05.2020 - Tag 9
+* Grid Manager Funktionen
+  * Duplizieren und Löschen von Grid-Elementen.
+  * Vorschau verfeinert.
+  * Backend (MicroService) zum Speichern von Grid(s) implementiert.
+  * Laden und Speichern des Grids.
+  * Admin- und Gott-Terminal als Grid-Element hinzugefügt.
+  * Unity Asset und Info-Panel als Grid-Element bereitgestellt.
+* Erste Version ohne "Hilfsmittel", wie manuell hinzugefügte Elemente.
+  ![Alles im Grid](images/grid-manager-002.jpg) 
+
 # 17.05.2020 - Tag 8
 * Grid Manager Funktionen
   * Anzeige der Elementbibliothek
@@ -12,13 +23,13 @@ welche Features erstellt und wie das Ganze gehostet wurde.
   * Hinzufügen zum Grid
   * Auswahl eines Grid-Elements
   * Verschieben und Rotieren des ausgewählten Grid-Elements    
-    ![](images/grid-manager-001.jpg)
+    ![Grid manager interface](images/grid-manager-001.jpg)
 
 # 16.05.2020 - Tag 7
 * Optimierung der Testumgebung (60% Zeitersparnis pro manuellen Test)
 * Justage des Skybox-Shader um Wolkenfarbe und -dichte mehr an der Realität zu erhalten.
 * Start des Grid-Manager (Konsole wir erst nach Admin-Login sichtbar)
-  ![](images/start-grid-manager.jpg)
+  ![Die Drei ...](images/start-grid-manager.jpg)
 * Reduzierung der Daten anhand von Neuanordnung der Elemente, so das Texturduplikate minimiert
   werden. Die Texturkomprimierung wurde auf "Crunch" gestellt und die Texturauflösung auf 
   4096x4096 reduziert.
