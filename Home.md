@@ -3,7 +3,7 @@ Willkommen itbock.de Blog!
 Hier protokolliere ich, was zum Erstellen meiner Voll-3D-Homepage für Arbeitsschritte notwendig waren, 
 welche Features erstellt und wie das Ganze gehostet wurde.
 
-[![Homepage preview](images/itbock.de_1.jpg)](https://www.itbock.de)
+[![Homepage preview](images/itbock.de_2.jpg)](https://www.itbock.de)
 
 # 18.05.2020 - Tag 9
 * Grid Manager Funktionen
