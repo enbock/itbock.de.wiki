@@ -5,6 +5,14 @@ welche Features erstellt und wie das Ganze gehostet wurde.
 
 [![Homepage preview](images/itbock.de_2.jpg)](https://www.itbock.de)
 
+# 19.05.2020 - Tag 10
+* Grid im Grid hinzugefügt. Damit lassen sich "Unter-Grids" erstellen und somit ganze Räume verschieben,
+  wenn notwendig.
+* Grid-Elemente mit "Datenspeicher" versehen. Dies kann genutzt werden, um Texte direkt 
+  editieren zu können.
+* Elementbibliothek weiter aufgefüllt.
+* Erster Homepageinhalt: Die "Testkammer"
+
 # 18.05.2020 - Tag 9
 * Grid Manager Funktionen
   * Duplizieren und Löschen von Grid-Elementen.
