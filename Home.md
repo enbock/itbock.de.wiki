@@ -12,6 +12,7 @@ welche Features erstellt und wie das Ganze gehostet wurde.
   editieren zu können.
 * Elementbibliothek weiter aufgefüllt.
 * Erster Homepageinhalt: Die "Testkammer"
+  ![](images/grid-manager-003.jpg)
 
 # 18.05.2020 - Tag 9
 * Grid Manager Funktionen
