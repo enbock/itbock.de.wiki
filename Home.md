@@ -1,17 +1,21 @@
 Willkommen itbock.de Blog!
 
-Hier protokolliere ich, was zum Erstellen meiner Voll-3D-Homepage für Arbeitsschritte notwendig waren, 
-welche Features erstellt und wie das Ganze gehostet wurde.
+Hier protokolliere ich, was zum Erstellen meiner Voll-3D-Homepage für Arbeitsschritte 
+notwendig waren, welche Features erstellt und wie das Ganze gehostet wurde.
 
 [![Homepage preview](images/itbock.de_2.jpg)](https://www.itbock.de)
 
+# 20.05.2020 - Tag 11
+* Grid editor korrigiert und verbessert. (Markierung nun deutlicher und Elementverschiebung 
+  nun richtiger Richtung und UI excluded vom Markierungsverhalten)
+* Erster Homepage-Inhalt "Der Testbereich" angefangen
+
 # 19.05.2020 - Tag 10
-* Grid im Grid hinzugefügt. Damit lassen sich "Unter-Grids" erstellen und somit ganze Räume verschieben,
-  wenn notwendig.
+* Grid im Grid hinzugefügt. Damit lassen sich "Unter-Grids" erstellen und somit ganze Räume 
+  verschieben, wenn notwendig.
 * Grid-Elemente mit "Datenspeicher" versehen. Dies kann genutzt werden, um Texte direkt 
   editieren zu können.
 * Elementbibliothek weiter aufgefüllt.
-* Erster Homepageinhalt: Die "Testkammer"
   ![](images/grid-manager-003.jpg)
 
 # 18.05.2020 - Tag 9
