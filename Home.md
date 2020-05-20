@@ -9,6 +9,7 @@ notwendig waren, welche Features erstellt und wie das Ganze gehostet wurde.
 * Grid editor korrigiert und verbessert. (Markierung nun deutlicher und Elementverschiebung 
   nun richtiger Richtung und UI excluded vom Markierungsverhalten)
 * Erster Homepage-Inhalt "Der Testbereich" angefangen
+* Korrekturen an den Grid-Elementen vorgenommen (Ausrichtung und Grid-Einrastung)
 
 # 19.05.2020 - Tag 10
 * Grid im Grid hinzugefügt. Damit lassen sich "Unter-Grids" erstellen und somit ganze Räume 
