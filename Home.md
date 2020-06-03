@@ -3,11 +3,20 @@ Willkommen itbock.de Blog!
 Hier protokolliere ich, was zum Erstellen meiner Voll-3D-Homepage für Arbeitsschritte 
 notwendig waren, welche Features erstellt und wie das Ganze gehostet wurde.
 
-[![Homepage preview](images/itbock.de_2.jpg)](https://www.itbock.de)
+[![Homepage preview](images/itbock.de_3.jpg)](https://www.itbock.de)
+
+Projekt-Zeit-Kosten gesamt: 116 Stunden
+
+# 03.06.2020 - Tag 12
+* Rotation zur Längsachse dem Grid-Editor hinzugefügt
+* Ersten "selbstgebautes" Asset(Türsturz) erstellt.
+* Test-Area funktional hinzugefügt (für jeden Besucher benutzbar)
+  ![Test area](images/TestArea-001.jpg)
 
 # 20.05.2020 - Tag 11
-* Grid editor korrigiert und verbessert. (Markierung nun deutlicher und Elementverschiebung 
-  nun richtiger Richtung und UI excluded vom Markierungsverhalten)
+* Projektzeit bis zum Tag 11: 110 Stunden
+* Grid-Editor korrigiert und verbessert. (Markierung nun deutlicher und Elementverschiebung 
+  nun richtiger Richtung und Monitor-UI vom Markierungsverhalten ausgeschlossen)
 * Erster Homepage-Inhalt "Der Testbereich" angefangen
 * Korrekturen an den Grid-Elementen vorgenommen (Ausrichtung und Grid-Einrastung)
 
