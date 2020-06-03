@@ -1,7 +1,7 @@
 Willkommen itbock.de Blog!
 
-Hier protokolliere ich, was zum Erstellen meiner Voll-3D-Homepage für Arbeitsschritte 
-notwendig waren, welche Features erstellt und wie das Ganze gehostet wurde.
+Hier protokolliere ich, welche Arbeitsschritte zum Erstellen meiner Voll-3D-Homepage
+notwendig waren und welche Features erstellt wurden.
 
 [![Homepage preview](images/itbock.de_3.jpg)](https://www.itbock.de)
 
