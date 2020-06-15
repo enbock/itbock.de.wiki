@@ -5,16 +5,19 @@ notwendig waren und welche Features erstellt wurden.
 
 [![Homepage preview](images/itbock.de_3.jpg)](https://www.itbock.de)
 
-Projekt-Zeit-Kosten gesamt: 116 Stunden
+Projekt-Zeit-Kosten gesamt: 121 Stunden
+
+# 15.06.2020 - Tag 13
+* Editor für Info-Panel integriert.    
+  ![InfoPanel mit Text](images/InfoPanel-002.jpg)
 
 # 03.06.2020 - Tag 12
 * Rotation zur Längsachse dem Grid-Editor hinzugefügt
-* Ersten "selbstgebautes" Asset(Türsturz) erstellt.
+* Erstes "selbstgebautes" Asset(Türsturz) erstellt.
 * Test-Area funktional hinzugefügt (für jeden Besucher benutzbar)
   ![Test area](images/TestArea-001.jpg)
 
 # 20.05.2020 - Tag 11
-* Projektzeit bis zum Tag 11: 110 Stunden
 * Grid-Editor korrigiert und verbessert. (Markierung nun deutlicher und Elementverschiebung 
   nun richtiger Richtung und Monitor-UI vom Markierungsverhalten ausgeschlossen)
 * Erster Homepage-Inhalt "Der Testbereich" angefangen
