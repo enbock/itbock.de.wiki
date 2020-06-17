@@ -5,7 +5,11 @@ notwendig waren und welche Features erstellt wurden.
 
 [![Homepage preview](images/itbock.de_3.jpg)](https://www.itbock.de)
 
-Projekt-Zeit-Kosten gesamt: 121 Stunden
+Projekt-Zeit-Kosten gesamt: 126 Stunden
+
+# 15.06.2020 - Tag 13
+* Slide Show integration für die Info-Panel.    
+  ![InfoPanel SlideShow Properties](images/InfoPanel-003.jpg)
 
 # 15.06.2020 - Tag 13
 * Editor für Info-Panel integriert.    
