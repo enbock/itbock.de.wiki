@@ -7,7 +7,7 @@ notwendig waren und welche Features erstellt wurden.
 
 Projekt-Zeit-Kosten gesamt: 126 Stunden
 
-# 15.06.2020 - Tag 13
+# 15.06.2020 - Tag 14
 * Slide Show integration für die Info-Panel.    
   ![InfoPanel SlideShow Properties](images/InfoPanel-003.jpg)
 
