@@ -5,7 +5,11 @@ notwendig waren und welche Features erstellt wurden.
 
 [![Homepage preview](images/itbock.de_3.jpg)](https://www.itbock.de)
 
-Projekt-Zeit-Kosten gesamt: 126 Stunden
+Projekt-Zeit-Kosten gesamt: 134 Stunden
+
+# 15.06.2020 - Tag 15
+* Integration der Tutorial-Info-Wände mit der Slide Show.    
+  ![Tutorial SlideShow](images/InfoPanel-004.jpg)
 
 # 15.06.2020 - Tag 14
 * Slide Show integration für die Info-Panel.    
